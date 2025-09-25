@@ -1,0 +1,17 @@
+.countryDiv{
+    border: 2px solid salmon;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.flag{
+    width: 80px;
+    height: 50px;
+    margin: 10 auto;
+}
+
+
+.countryVisitedBg{
+    background-color: tomato;
+}
